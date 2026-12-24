@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-elasticsearch
-  version: "6.10.0"
+  version: "6.10.1"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_elasticsearch-${{ version }}.tar.gz
-  sha256: f1183724c0f4534205f33384a8ae4118a8730b1b3fa34dcf0f25731b4c25be1f
+  sha256: 384192d1367955b23526a2118bf33950c9e78285e2f1b60fcb694a2d0500eb57
 
 build:
   noarch: python
